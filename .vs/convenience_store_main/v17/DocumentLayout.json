@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|c:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|solutionrelative:convenience_store_main\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|c:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|solutionrelative:convenience_store_main\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|c:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\views\\admin\\usercreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|solutionrelative:convenience_store_main\\views\\admin\\usercreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|c:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\views\\admin\\useredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B427DFE4-4F09-4707-83D4-9E441F637E2F}|convenience_store_main\\convenience_store_main.csproj|solutionrelative:convenience_store_main\\views\\admin\\useredit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 318,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserCreate.cshtml",
+              "DocumentMoniker": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Views\\Admin\\UserCreate.cshtml",
+              "RelativeDocumentMoniker": "convenience_store_main\\Views\\Admin\\UserCreate.cshtml",
+              "ToolTip": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Views\\Admin\\UserCreate.cshtml",
+              "RelativeToolTip": "convenience_store_main\\Views\\Admin\\UserCreate.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwDEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T21:48:45.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserEdit.cshtml",
+              "DocumentMoniker": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Views\\Admin\\UserEdit.cshtml",
+              "RelativeDocumentMoniker": "convenience_store_main\\Views\\Admin\\UserEdit.cshtml",
+              "ToolTip": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Views\\Admin\\UserEdit.cshtml",
+              "RelativeToolTip": "convenience_store_main\\Views\\Admin\\UserEdit.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T21:26:27.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "convenience_store_main\\Views\\Admin\\Login.cshtml",
+              "ToolTip": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "convenience_store_main\\Views\\Admin\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T21:17:08.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "convenience_store_main\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\th\u01B0 m\u1EE5c l\u00E0m b\u00E0i t\u1EADp\\\u0111\u1ED3 \u00E1n h\u1EC7 qu\u1EA3n tr\u1ECB csdl\\web\\convenience_store_main\\convenience_store_main\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "convenience_store_main\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAwwH4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:17:04.126Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
